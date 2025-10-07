@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {background-color: orange;
+                    display: grid;
+                    height: 1000px; width: 1200px;
+                    grid-template-columns: 1fr 1fr 1fr;
+                    padding: 20px;}
+
+        #box1 {background-color: blue; grid-row: 2/4; border: 5px solid rgb(35, 35, 201); margin-left: 10px; margin-right: 10px;}
+        #box2 {background-color: blue; grid-row: 4/6; margin-left: 10px; margin-right: 10px; border: 5px solid rgb(35, 35, 201)}
+
+        #cont1 {background-color: green; grid-row: 2/6;}
+        #cont2 {background-color: black; grid-row: 2/6; grid-column: 3/6;}
+
+        #box {background-color: purple; grid-column: 1/6;}
+    </style>
+</head>
+<body>
+    <div class = "container">
+        <div id = "box"></div>
+        <div id = "cont1"></div>
+        <div id = "cont2"></div>
+        <div id="box1"></div>
+        <div id="box2"></div>
+        <!-- <div class="box2"></div>
+        <div class="box2"></div>
+        <div class="box3"></div>
+        <div class="box3"></div> -->
+    </div>
+</body>
+</html>

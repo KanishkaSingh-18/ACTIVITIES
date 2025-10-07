@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card{
+            width: 550px;
+            margin: auto;
+            background-color: white;
+            border-radius: 16px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.28);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        img{
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        h2{
+            font-size: 20px;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .box1{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-left: 0px;
+        }
+
+        .box2{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            /* padding: 40px; */
+        }
+
+        p{
+            line-height: 130%;
+            margin-bottom: 20px;
+        }
+
+        button{
+            background-color: blueviolet;
+            color: white;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            padding: 12px;
+            margin-left: 9px;
+        }
+
+        button:hover{
+            opacity: 0.7;
+        }
+
+        @media (max-width: 640px){
+            .card{
+                display: flex;
+                flex-direction: column;
+                width: 90vw;
+                padding: 20px;
+            }
+
+            .box1{
+                margin-left: 0px;
+                margin-bottom: 20px;
+                align-items: center;
+            }
+
+            img{
+                width: 100px;
+                height: 100px;
+            }
+
+            .box2{
+                padding: 19px;
+            }
+
+            h2{
+                font-size: 20px;
+            }
+
+            button{
+                width: 100%;
+                display: block;
+                margin: auto;
+                margin-bottom: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="box1">
+            <img src="https://cdn.pixabay.com/photo/2023/02/18/11/00/icon-7797704_1280.png" alt="PROFILE PICTURE">
+            <h2>KANISHKA SINGH</h2>
+        </div>
+
+        <div class="box2">
+            <p>Hey! I am Kanishka Singh, completing my undergrad in Computer Scinece from Scaler School of
+            Technology, Bengaluru.<p>
+        
+            <button>Contact</button>
+            <button>Portfolio</button>
+        </div>
+    </div>
+</body>
+</html>
